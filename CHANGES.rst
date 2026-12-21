@@ -5,7 +5,15 @@ Changelog
 1.0.10 (unreleased)
 -------------------
 
-- Nothing changed yet.
+- New ``redturtle.rsync.transport`` module, shared by the sync add-ons to fetch
+  their source from ``ftps://``, ``sftp://``, ``http(s)://`` or a confined local
+  path: ``fetch_text``/``fetch_bytes`` for a single file and ``fetch_files`` for
+  several files of the same remote directory over a single connection.
+  Credentials come from the URI, then from ``<PREFIX>_USERNAME``/``<PREFIX>_PASSWORD``
+  environment variables, then from ``~/.netrc``. FTPS reuses the TLS session on
+  the data channel and verifies the server certificate (system CAs or
+  ``<PREFIX>_CAFILE``; explicit opt-out with ``<PREFIX>_TLS_VERIFY=false``).
+  [mamico]
 
 
 1.0.9 (2026-10-13)
