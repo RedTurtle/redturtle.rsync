@@ -2,7 +2,7 @@ Changelog
 =========
 
 
-1.0.10 (unreleased)
+1.0.10 (2026-12-21)
 -------------------
 
 - New ``redturtle.rsync.transport`` module, shared by the sync add-ons to fetch
